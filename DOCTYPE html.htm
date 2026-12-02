@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Delhi East Postal Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="overlay">
+    <h1>Delhi East Postal Business Dashboard</h1>
+    <p>Revenue, Booking, Payment & MO Analytics</p>
+  </div>
+</header>
+
+<section class="kpis">
+  <div class="card">
+    <h3>Total Revenue</h3>
+    <span id="totalRevenue">₹0</span>
+  </div>
+
+  <div class="card">
+    <h3>Total Articles</h3>
+    <span id="totalArticles">0</span>
+  </div>
+
+  <div class="card">
+    <h3>MO Value</h3>
+    <span id="moValue">₹0</span>
+  </div>
+</section>
+
+<section class="filter-bar">
+  <label>Office:</label>
+  <select id="officeFilter">
+    <option>All Offices</option>
+  </select>
+</section>
+
+<section class="chart-grid">
+  <div class="chart-card">
+    <canvas id="revenueChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <canvas id="officeRankChart"></canvas>
+  </div>
+</section>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
